@@ -1,0 +1,51 @@
+Start testing: May 27 16:38 中国标准时间
+----------------------------------------------------------
+1/2 Testing: fsm_demo
+1/2 Test: fsm_demo
+Command: "D:/C-Projects/BoostLearn/build/fsm_demo_main.exe"
+Directory: D:/C-Projects/BoostLearn/build
+"fsm_demo" start time: May 27 16:38 中国标准时间
+Output:
+----------------------------------------------------------
+[event] boost::ext::sml::v1_1_13::back::on_entry<boost::ext::sml::v1_1_13::back::_, boost::ext::sml::v1_1_13::back::initial>
+[event] ev_connect
+[guard] 1
+[event] boost::ext::sml::v1_1_13::back::on_exit<boost::ext::sml::v1_1_13::back::_, ev_connect>
+[transition]
+[action]
+[tcp] connect to 127.0.0.1
+[event] boost::ext::sml::v1_1_13::back::on_entry<boost::ext::sml::v1_1_13::back::_, ev_connect>
+[event] ev_success
+[event] boost::ext::sml::v1_1_13::back::on_exit<boost::ext::sml::v1_1_13::back::_, ev_success>
+[transition]
+[action]
+[fsm] connected
+[event] boost::ext::sml::v1_1_13::back::on_entry<boost::ext::sml::v1_1_13::back::_, ev_success>
+[action]
+[entry] connected
+[event] ev_ping
+[action]
+[tcp] ping
+[event] ev_disconnect
+[event] boost::ext::sml::v1_1_13::back::on_exit<boost::ext::sml::v1_1_13::back::_, ev_disconnect>
+[action]
+[exit] connected
+[transition]
+[action]
+[tcp] disconnect
+[event] boost::ext::sml::v1_1_13::back::on_entry<boost::ext::sml::v1_1_13::back::_, ev_disconnect>
+[event] ev_shutdown
+[event] boost::ext::sml::v1_1_13::back::on_exit<boost::ext::sml::v1_1_13::back::_, ev_shutdown>
+[transition]
+[action]
+[fsm] shutdown
+[event] boost::ext::sml::v1_1_13::back::on_entry<boost::ext::sml::v1_1_13::back::_, ev_shutdown>
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"fsm_demo" end time: May 27 16:38 中国标准时间
+"fsm_demo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 27 16:38 中国标准时间
