@@ -1,0 +1,21 @@
+# 编译输出
+build/
+cmake-build-*/
+*.o
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# CMake 生成文件
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE
+.idea/
+.vscode/
+*.user
